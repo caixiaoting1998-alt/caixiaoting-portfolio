@@ -8,6 +8,7 @@ body[data-case=foundation]{--paper:#fffbf3}
 .original-page{max-width:1080px;margin:0 auto}
 .original-canvas{position:relative;width:100%;line-height:0}
 .original-image{display:block;width:100%;height:auto;margin:0;padding:0;border:0}
+.original-image img{display:block;width:100%;height:auto;margin:0;padding:0;border:0}
 .original-anchor{position:absolute;left:0;width:1px;height:1px;pointer-events:none}
 .original-hotspot{position:absolute;display:block;line-height:normal;z-index:2;border-radius:2px}
 .original-hotspot:focus-visible{outline:2px solid #ff7627;outline-offset:3px}
